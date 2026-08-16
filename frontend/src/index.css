@@ -1,0 +1,189 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@import url('https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&display=swap');
+
+:root {
+  --color-bg: #F5F5F5;
+  --color-card: #FFFFFF;
+  --color-muted-bg: #ECECEC;
+  --color-primary: #1C1C1C;
+  --color-primary-hover: #2E2E2E;
+  --color-primary-text: #C9A227;
+  --color-secondary: #2E2E2E;
+  --color-accent: #C9A227;
+  --color-success: #C9A227;
+  --color-success-hover: #B89220;
+  --color-text: #222222;
+  --color-subtext: #4A4A4A;
+  --color-border: #D6D6D6;
+  --color-soft-border: #E3E3E3;
+  --color-on-primary: #F5F5F5;
+  --color-on-secondary: #F5F5F5;
+}
+
+@layer base {
+  body {
+    @apply bg-gray-50 text-gray-600 antialiased;
+  }
+  
+  h1 {
+    @apply text-4xl font-bold;
+    color: var(--color-text);
+  }
+  
+  h2 {
+    @apply text-3xl font-semibold;
+    color: var(--color-text);
+  }
+  
+  h3 {
+    @apply text-2xl font-semibold;
+    color: var(--color-text);
+  }
+}
+
+@layer components {
+  .btn-primary {
+    @apply px-6 py-3 rounded-lg font-semibold
+           transition duration-200 ease-in-out
+           focus:outline-none focus:ring-2 focus:ring-primary-500 focus:ring-offset-2;
+    background-color: var(--color-primary);
+    color: var(--color-on-primary);
+  }
+
+  .btn-primary:hover {
+    background-color: var(--color-primary-hover);
+  }
+  
+  .btn-secondary {
+    @apply px-6 py-3 rounded-lg font-medium
+           transition duration-200 ease-in-out
+           focus:outline-none focus:ring-2 focus:ring-gray-500 focus:ring-offset-2;
+    background-color: var(--color-secondary);
+    color: var(--color-on-secondary);
+  }
+
+  .btn-secondary:hover {
+    background-color: #3A3A3A;
+  }
+  
+  .input-field {
+    @apply w-full px-4 py-3 border border-gray-300 rounded-lg bg-white text-gray-900
+           focus:outline-none focus:ring-2 focus:ring-primary-500 focus:border-transparent
+           transition duration-200 ease-in-out;
+  }
+  
+  .card {
+    @apply bg-white rounded-xl shadow-md overflow-hidden hover:shadow-lg transition duration-300;
+    border: 1px solid var(--color-soft-border);
+  }
+}
+
+@layer utilities {
+  .bg-gray-50 {
+    background-color: var(--color-bg) !important;
+  }
+
+  .bg-gray-100 {
+    background-color: var(--color-muted-bg) !important;
+  }
+
+  .hover\:bg-gray-50:hover,
+  .hover\:bg-gray-100:hover {
+    background-color: var(--color-muted-bg) !important;
+  }
+
+  .text-gray-600,
+  .text-gray-500,
+  .text-gray-400,
+  .text-gray-300 {
+    color: var(--color-subtext) !important;
+  }
+
+  .text-gray-800,
+  .text-gray-700,
+  .text-gray-900 {
+    color: var(--color-text) !important;
+  }
+
+  .border-gray-200,
+  .border-gray-300,
+  .border-gray-400 {
+    border-color: var(--color-border) !important;
+  }
+
+  .bg-primary-50 {
+    background-color: #F7F0D6 !important;
+  }
+
+  .bg-primary-100 {
+    background-color: #F1E3AB !important;
+  }
+
+  .border-primary-200 {
+    border-color: #E6D07A !important;
+  }
+
+  .bg-primary-600,
+  .bg-blue-600,
+  .bg-indigo-600 {
+    background-color: var(--color-primary) !important;
+    color: var(--color-on-primary) !important;
+  }
+
+  .hover\:bg-primary-700:hover,
+  .hover\:bg-blue-700:hover,
+  .hover\:bg-indigo-700:hover {
+    background-color: var(--color-primary-hover) !important;
+    color: var(--color-on-primary) !important;
+  }
+
+  .text-primary-600,
+  .text-primary-500,
+  .text-primary-700,
+  .text-blue-600,
+  .text-indigo-600 {
+    color: var(--color-primary-text) !important;
+  }
+
+  .hover\:text-primary-700:hover,
+  .hover\:text-primary-800:hover {
+    color: var(--color-success-hover) !important;
+  }
+
+  .bg-secondary-500,
+  .bg-secondary-600,
+  .bg-secondary-700,
+  .bg-secondary-800 {
+    background-color: var(--color-secondary) !important;
+  }
+
+  .hover\:bg-secondary-500:hover {
+    background-color: #3A3A3A !important;
+  }
+
+  .bg-success-500,
+  .bg-emerald-500,
+  .bg-teal-500 {
+    background-color: var(--color-success) !important;
+    color: #1C1C1C !important;
+  }
+
+  .hover\:bg-success-600:hover,
+  .hover\:bg-emerald-600:hover,
+  .hover\:bg-teal-600:hover {
+    background-color: var(--color-success-hover) !important;
+  }
+
+  .text-success-500,
+  .text-emerald-500,
+  .text-teal-500 {
+    color: var(--color-success) !important;
+  }
+
+  .text-white {
+    color: #FFFFFF !important;
+  }
+}
